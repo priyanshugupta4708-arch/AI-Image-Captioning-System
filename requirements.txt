@@ -1,0 +1,8 @@
+streamlit==1.36.0
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.42.0
+Pillow>=10.3.0
+requests>=2.32.0
+numpy>=1.26.0
+accelerate>=0.31.0
